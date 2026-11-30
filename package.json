@@ -1,6 +1,6 @@
 {
   "name": "larvitimages",
-  "version": "0.13.158",
+  "version": "0.13.159",
   "author": {
     "name": "Mikael 'Lilleman' Göransson",
     "email": "lilleman@larvit.se",
@@ -9,7 +9,7 @@
   "private": false,
   "dependencies": {
     "image-type": "6.1.0",
-    "jimp": "1.6.1",
+    "jimp": "2.2.2",
     "larvitdbmigration": "7.0.229",
     "larvitslugify": "2.0.1",
     "larvitutils": "5.1.217",
